@@ -32,6 +32,12 @@ Built using React and Tailwind CSS with local storage support.
 
 ---
 
+## 🌐 Live Demo
+
+👉 https://bookmark-manager-o6k9flg3x-arhxn-xhmds-projects.vercel.app
+
+---
+
 ## 🚀 Getting Started
 
 1. Clone the repository  
