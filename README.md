@@ -34,7 +34,7 @@ Built using React and Tailwind CSS with local storage support.
 
 ## 🌐 Live Demo
 
-👉 bookmark-manager-mu-henna.vercel.app
+👉 [bookmark-manager-mu-henna.vercel.app](https://bookmark-manager-mu-henna.vercel.app/)
 
 ---
 
